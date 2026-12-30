@@ -11,13 +11,13 @@ An end-to-end Formula 1 race engineering and analytics platform built with **Pyt
 ## Dashboard Preview
 
 ### Track Dominance
-![Track Dominance](assets/track_dominance.png)
+![Track Dominance](assets/track_dominance.jpeg)
 
 ### Fuel-Corrected Tire Degradation
-![Tire Degradation](assets/tire_degradation.png)
+![Tire Degradation](assets/tire_degradation.jpeg)
 
 ### Undercut / Overcut Simulator
-![Undercut Simulator](assets/undercut_simulator.png)
+![Undercut Simulator](assets/undercut_simulator.jpeg)
 
 ## Tech Stack
 * **ETL & Ingestion:** Python, `requests`, Pandas, OpenF1 API
